@@ -1,0 +1,17 @@
+{
+  "name": "Клиника ДНК — Косметология (Дубна)",
+  "short_name": "ДНК Косметология",
+  "description": "Отделение врачебной и аппаратной косметологии Клиники ДНК в Дубне на Понтекорво, 19 (3 этаж).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F5F0",
+  "theme_color": "#1F3324",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
