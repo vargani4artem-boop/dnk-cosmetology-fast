@@ -28,6 +28,7 @@
     drawer.setAttribute("aria-hidden", String(!open));
     if (burger) burger.setAttribute("aria-expanded", String(open));
     document.body.style.overflow = open ? "hidden" : "";
+    document.body.classList.toggle("is-overlay-open", open);
   };
   if (burger) burger.addEventListener("click", () => toggleDrawer(true));
   $$("[data-close-drawer]").forEach((el) => el.addEventListener("click", () => toggleDrawer(false)));
@@ -254,6 +255,7 @@
     el.classList.add("is-open");
     el.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
+    document.body.classList.add("is-overlay-open");
   };
   const closeAllModals = () => {
     [bookingModal, serviceModal, lightbox].forEach((m) => {
@@ -262,6 +264,7 @@
       m.setAttribute("aria-hidden", "true");
     });
     document.body.style.overflow = "";
+    document.body.classList.remove("is-overlay-open");
   };
 
   document.addEventListener("click", (e) => {
